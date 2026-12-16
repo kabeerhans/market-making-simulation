@@ -1,3 +1,3 @@
 # market-making-simulation README
 
-Computational study of fixed-spread, inventory-aware, and volatility-sensitive market-making strategies 
+Computational Study of Fixed-Spread, Inventory-Aware, and Volatility-Sensitive Market-Making Strategies 
